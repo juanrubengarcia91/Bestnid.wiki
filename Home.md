@@ -20,3 +20,11 @@ DER:
 https://github.com/juanrubengarcia91/Bestnid/blob/master/DER%201era%20entrega.pdf
 
 Pila del producto: subida en Pivotal Tracker
+
+***TERCERA ENTREGA***
+
+DER corregido:
+[https://github.com/juanrubengarcia91/Bestnid/blob/master/Modelo%20Conceptual.pdf](https://github.com/juanrubengarcia91/Bestnid/blob/master/Modelo%20Conceptual.pdf)
+
+PGP:
+[https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015.doc)
