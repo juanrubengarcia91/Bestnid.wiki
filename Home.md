@@ -28,3 +28,5 @@ DER corregido:
 
 PGP:
 [https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015.doc)
+
+Pila del producto actualizada: subida en Pivotal Tracker
