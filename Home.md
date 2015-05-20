@@ -30,3 +30,10 @@ PGP:
 [https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015.doc)
 
 Pila del producto actualizada: subida en Pivotal Tracker
+
+**CUARTA ENTREGA**
+PGP corregido:[https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015-corregido.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015-corregido.doc)
+
+Riesgos:[https://github.com/juanrubengarcia91/Bestnid/blob/master/Riesgos-2015-Terminado.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/Riesgos-2015-Terminado.doc)
+
+Interfaz de usuario:[https://github.com/juanrubengarcia91/Bestnid/blob/master/Dise%C3%B1o%20de%20Interfaces-Terminado.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/Dise%C3%B1o%20de%20Interfaces-Terminado.doc)
