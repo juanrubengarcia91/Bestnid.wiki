@@ -38,3 +38,7 @@ PGP corregido:[https://github.com/juanrubengarcia91/Bestnid/blob/master/PGP-2015
 Riesgos:[https://github.com/juanrubengarcia91/Bestnid/blob/master/Riesgos-2015-Terminado.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/Riesgos-2015-Terminado.doc)
 
 Interfaz de usuario:[https://github.com/juanrubengarcia91/Bestnid/blob/master/Dise%C3%B1o%20de%20Interfaces-Terminado.doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/Dise%C3%B1o%20de%20Interfaces-Terminado.doc)
+
+**QUINTA ENTREGA**
+Riesgos corregido: [https://github.com/juanrubengarcia91/Bestnid/blob/master/Riesgos-2015-Terminado..doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/Riesgos-2015-Terminado..doc)
+Interfaz de usuario corregido: [https://github.com/juanrubengarcia91/Bestnid/blob/master/Dise%C3%B1o%20de%20Interfaces-Terminado..doc](https://github.com/juanrubengarcia91/Bestnid/blob/master/Dise%C3%B1o%20de%20Interfaces-Terminado..doc)
